@@ -1,0 +1,9 @@
+{
+  "name": "berat-yenilmez",
+  "version": "1.0.0",
+  "description": "Eğlenceli shoot-em-up oyunu",
+  "main": "index.html",
+  "keywords": ["oyun", "game", "p5.js", "arcade"],
+  "author": "berat20564-cmyk",
+  "license": "MIT"
+}
